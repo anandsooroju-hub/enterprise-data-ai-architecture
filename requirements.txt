@@ -1,0 +1,2 @@
+# No third-party packages are required for Lab 01.
+# Add pinned dependencies only when a later lab requires them.

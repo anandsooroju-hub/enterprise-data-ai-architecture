@@ -1,0 +1,11 @@
+flowchart LR
+    A[Source application commit] -->|source_commit_at| B[Ingestion: batch / CDC / API / event]
+    B -->|received_at| C[Validate and process]
+    C -->|processed_at| D[Publish governed data product]
+    D -->|published_at| E[Consumer: dashboard / API / application / AI]
+    E -->|available_at| F[Business user can act]
+
+    G[Scheduler / orchestrator] -. triggers and monitors .-> B
+    H[Operational observability] -. measures lag, failures and SLA .-> B
+    H -. measures lag, failures and SLA .-> C
+    H -. measures lag, failures and SLA .-> E
