@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Enterprise Data & AI Architecture Lab
 
 A practical, evolving architecture project built around a fictional energy enterprise. The objective is to practise the full architect workflow: discover business needs, assess the current state, design a target architecture, validate decisions with working prototypes, and plan production delivery.
@@ -41,3 +42,7 @@ All organisation names, source systems and data used in the scenario are fiction
 Lab 02 builds on the fictional supplier/procurement scenario with a runnable Bronze → Silver → Gold warehouse prototype. See [`labs/02-medallion/README.md`](labs/02-medallion/README.md) for the run command, table design, example query and exercises, and [`diagrams/supplier_medallion_architecture.md`](diagrams/supplier_medallion_architecture.md) for the target data flow. It uses Python's standard library and SQLite; no extra packages are required.
 
 To follow the LinkedIn Learning course alongside this project, start with [`docs/course-companion.md`](docs/course-companion.md), then complete Lab 02's checkpoints in order. The first build checkpoint covers documenting data flow and validating Bronze.
+=======
+# sql-data-warehouse-project
+sql-data-warehouse-project
+>>>>>>> d1e729107e4b3a9249501f3c654571a243451c8c
